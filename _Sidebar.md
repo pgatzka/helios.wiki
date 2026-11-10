@@ -1,4 +1,6 @@
-* **[Home](Home.md)**
-* **[Tools](Tools.md)**
-  * [List Schemas](List-Schemas.md)
-  * [List Tables](List-Tables.md)
+# Table of contents
+
+* **[Home](Home)**
+* **[Tools](Tools)**
+  * [List Schemas](List-Schemas)
+  * [List Tables](List-Tables)
