@@ -36,8 +36,8 @@ tool:
       schemas:
         type: array
         description: >-
-          Schemas on this page that match name_filter. Empty when no schema
-          matches.
+          Schemas on this page that match name_filter, sorted by name in
+          ascending alphabetical order. Empty when no schema matches.
         items:
           type: object
           properties:

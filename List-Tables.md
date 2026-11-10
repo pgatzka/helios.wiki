@@ -47,8 +47,8 @@ tool:
       tables:
         type: array
         description: >-
-          Tables on this page that match name_filter. Empty when no table
-          matches.
+          Tables on this page that match name_filter, sorted by name in
+          ascending alphabetical order. Empty when no table matches.
         items:
           type: object
           properties:
